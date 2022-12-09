@@ -7,3 +7,8 @@ Provides a conveinent interface to git. We can have open workspaces on the serve
 ## Plan for group permissions
 
 Some sort of database will probably hold the actual group permissions, but git hooks will handle everything else. This should allow using the git client as a way to use the service without having to use the frontend.
+
+## Overall plan
+
+- Build on top of gitea, it has an incredibly powerful API & oauth2 provider. This is fine. Who cares. Be a client for a client. People that prefer gitea can use gitea. We're just adding more specific security features, higher multi-tenancy, and a specific interface to appeal to a specific type of user.
+- Use create-react-app or preact. Create-react-app would provide the most familiar interaction for any new developers joining the project. Preact would offer a PWA by default interface. Next.js would probably be a lot hardier and its got more of an existing existence.
