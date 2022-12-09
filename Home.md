@@ -1,3 +1,7 @@
+## Project Goal
+
+Provide roleplayers with a ulti-tenant wiki service with pull requests, groups, and interwiki interaction. Eventually, communicate on ipfs or activitypub. Likely using noosphere's orb protocol to make it all work.
+
 ## Useful libraries
 
 ### [gift - npm](https://www.npmjs.com/package/gift)
@@ -16,4 +20,4 @@ Some sort of database will probably hold the actual group permissions, but git h
 
 ## Implementation Concepts
 
-- We can probably do interwiki editing and pull requests more simply and closer to the original Sigil design document by using [git's email services](https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Email) and sending emails internally?
+- We can probably do interwiki editing and pull requests more simply and closer to the original [Sigil design document](https://gist.github.com/kinostl/920103fd1fc03cda341f74a58ecd1073) by using [git's email services](https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Email) and sending emails internally?
